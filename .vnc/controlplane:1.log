@@ -1,0 +1,154 @@
+
+Xvnc TigerVNC 1.13.1 - built 2024-04-01 08:26
+Copyright (C) 1999-2022 TigerVNC Team and many others (see README.rst)
+See https://www.tigervnc.org for information on TigerVNC.
+Underlying X server release 12101011
+
+
+Thu Nov  5 11:26:45 2026
+ vncext:      VNC extension running!
+ vncext:      Listening for VNC connections on all interface(s), port 5901
+ vncext:      created VNC server for screen 0
+3NI3X0 New Xtigervnc server 'controlplane:1 (root)' on port 5901 for display :1.
+3NI3X0 Use xtigervncviewer -SecurityTypes None controlplane:1 to connect to the VNC server.
+/usr/bin/startxfce4: X server already running on display :1
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Could not resolve keysym XF86CameraAccessEnable
+> Warning:          Could not resolve keysym XF86CameraAccessDisable
+> Warning:          Could not resolve keysym XF86CameraAccessToggle
+> Warning:          Could not resolve keysym XF86NextElement
+> Warning:          Could not resolve keysym XF86PreviousElement
+> Warning:          Could not resolve keysym XF86AutopilotEngageToggle
+> Warning:          Could not resolve keysym XF86MarkWaypoint
+> Warning:          Could not resolve keysym XF86Sos
+> Warning:          Could not resolve keysym XF86NavChart
+> Warning:          Could not resolve keysym XF86FishingChart
+> Warning:          Could not resolve keysym XF86SingleRangeRadar
+> Warning:          Could not resolve keysym XF86DualRangeRadar
+> Warning:          Could not resolve keysym XF86RadarOverlay
+> Warning:          Could not resolve keysym XF86TraditionalSonar
+> Warning:          Could not resolve keysym XF86ClearvuSonar
+> Warning:          Could not resolve keysym XF86SidevuSonar
+> Warning:          Could not resolve keysym XF86NavInfo
+Errors from xkbcomp are not fatal to the X server
+[mi] mieq: warning: overriding existing handler (nil) with 0x62837df3e580 for event 2
+[mi] mieq: warning: overriding existing handler (nil) with 0x62837df3e580 for event 3
+gpg-agent[24116]: directory '/root/.gnupg' created
+gpg-agent[24116]: directory '/root/.gnupg/private-keys-v1.d' created
+gpg-agent[24117]: gpg-agent (GnuPG) 2.4.4 started
+
+(xfwm4:24118): xfwm4-WARNING **: 11:26:45.874: Unsupported GL renderer (llvmpipe (LLVM 20.1.2, 256 bits)).
+
+(polkit-gnome-authentication-agent-1:24162): polkit-gnome-1-WARNING **: 11:26:46.662: Unable to determine the session we are in: No session for pid 24162
+Connection failure: Connection refused
+pa_context_connect() failed: Connection refused
+Xlib:  extension "DPMS" missing on display ":1.0".
+
+(xfce4-power-manager:24159): xfce4-power-manager-WARNING **: 11:26:46.829: Monitor is not DPMS capable
+
+** (light-locker:24176): ERROR **: 11:26:46.868: session_id is not set, is /proc mounted with hidepid>0?
+xfce4-panel-Message: 11:26:47.231: Plugin "(null)-4" was not found and has been removed from the configuration
+
+** (xiccd:24170): WARNING **: 11:26:47.238: EDID is empty
+xfce4-panel-Message: 11:26:49.677: Plugin "(null)-19" was not found and has been removed from the configuration
+
+(wrapper-2.0:24254): xfce4-power-manager-plugin-WARNING **: 11:26:50.466: Xfce4-power-manager: The panel plugin is present, so the tray icon gets disabled.
+Killing Xtigervnc process ID 24070...xfsettingsd: Another instance took over. Leaving...
+
+** (xiccd:24170): WARNING **: 11:37:18.751: Exiting
+
+(Thunar:24147): thunar-WARNING **: 11:37:18.750: Name 'org.xfce.FileManager' lost on the message dbus.
+
+(Thunar:24147): thunar-WARNING **: 11:37:18.752: Name 'org.freedesktop.FileManager1' lost on the message dbus.
+Another notification daemon is running, exiting
+Another notification daemon is running, exiting
+
+** (xfce4-power-manager:24159): WARNING **: 11:37:18.760: Error: The connection is closed
+
+
+** (xfce4-power-manager:24159): WARNING **: 11:37:18.760: Error: The connection is closed
+
+XIO:  fatal IO error 25 (Inappropriate ioctl for device) on X server ":1.0"
+      after 25 requests (25 known processed) with 0 events remaining.
+
+Thu Nov  5 11:37:18 2026
+ ComparingUpdateTracker: 0 pixels in / 0 pixels out
+ ComparingUpdateTracker: (1:-nan ratio)
+ success!
+gpg-agent[24117]: DBG: SIGCONT received - breaking select
+gpg-agent[24117]: SIGTERM received - shutting down ...
+gpg-agent[24117]: gpg-agent (GnuPG) 2.4.4 stopped
+
+Xvnc TigerVNC 1.13.1 - built 2024-04-01 08:26
+Copyright (C) 1999-2022 TigerVNC Team and many others (see README.rst)
+See https://www.tigervnc.org for information on TigerVNC.
+Underlying X server release 12101011
+
+
+Tue Dec  1 14:05:10 2026
+ vncext:      VNC extension running!
+ vncext:      Listening for VNC connections on all interface(s), port 5901
+ vncext:      created VNC server for screen 0
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Could not resolve keysym XF86CameraAccessEnable
+> Warning:          Could not resolve keysym XF86CameraAccessDisable
+> Warning:          Could not resolve keysym XF86CameraAccessToggle
+> Warning:          Could not resolve keysym XF86NextElement
+> Warning:          Could not resolve keysym XF86PreviousElement
+> Warning:          Could not resolve keysym XF86AutopilotEngageToggle
+> Warning:          Could not resolve keysym XF86MarkWaypoint
+> Warning:          Could not resolve keysym XF86Sos
+> Warning:          Could not resolve keysym XF86NavChart
+> Warning:          Could not resolve keysym XF86FishingChart
+> Warning:          Could not resolve keysym XF86SingleRangeRadar
+> Warning:          Could not resolve keysym XF86DualRangeRadar
+> Warning:          Could not resolve keysym XF86RadarOverlay
+> Warning:          Could not resolve keysym XF86TraditionalSonar
+> Warning:          Could not resolve keysym XF86ClearvuSonar
+> Warning:          Could not resolve keysym XF86SidevuSonar
+> Warning:          Could not resolve keysym XF86NavInfo
+Errors from xkbcomp are not fatal to the X server
+[mi] mieq: warning: overriding existing handler (nil) with 0x61335f051580 for event 2
+[mi] mieq: warning: overriding existing handler (nil) with 0x61335f051580 for event 3
+3NI3X0 New Xtigervnc server 'controlplane:1 (root)' on port 5901 for display :1.
+3NI3X0 Use xtigervncviewer -SecurityTypes None controlplane:1 to connect to the VNC server.
+/usr/bin/startxfce4: X server already running on display :1
+
+(xfwm4:2707): xfwm4-WARNING **: 14:05:11.789: Unsupported GL renderer (llvmpipe (LLVM 20.1.2, 256 bits)).
+
+(polkit-gnome-authentication-agent-1:2867): polkit-gnome-1-WARNING **: 14:05:13.792: Unable to determine the session we are in: No session for pid 2867
+Connection failure: Connection refused
+pa_context_connect() failed: Connection refused
+Xlib:  extension "DPMS" missing on display ":1.0".
+
+(xfce4-power-manager:2863): xfce4-power-manager-WARNING **: 14:05:13.894: Monitor is not DPMS capable
+
+** (xiccd:2885): WARNING **: 14:05:14.090: EDID is empty
+
+** (light-locker:2887): ERROR **: 14:05:14.110: session_id is not set, is /proc mounted with hidepid>0?
+
+** (xiccd:2885): CRITICAL **: 14:05:14.573: device 'xrandr-default' does not exist
+Another notification daemon is running, exiting
+Another notification daemon is running, exiting
+Killing Xtigervnc process ID 2644...
+(xfce4-panel:2774): xfce4-panel-CRITICAL **: 14:14:23.359: Name org.xfce.Panel lost on the message dbus, exiting.
+xfsettingsd: Another instance took over. Leaving...
+
+** (xiccd:2885): WARNING **: 14:14:23.370: Exiting
+
+(Thunar:2780): thunar-WARNING **: 14:14:23.373: Name 'org.xfce.FileManager' lost on the message dbus.
+
+(Thunar:2780): thunar-WARNING **: 14:14:23.373: Name 'org.freedesktop.FileManager1' lost on the message dbus.
+
+** (xfce4-power-manager:2863): WARNING **: 14:14:23.393: Error: The connection is closed
+
+
+** (xfce4-power-manager:2863): WARNING **: 14:14:23.393: Error: The connection is closed
+
+XIO:  fatal IO error 25 (Inappropriate ioctl for device) on X server ":1.0"
+      after 25 requests (25 known processed) with 0 events remaining.
+
+Tue Dec  1 14:14:23 2026
+ ComparingUpdateTracker: 0 pixels in / 0 pixels out
+ ComparingUpdateTracker: (1:-nan ratio)
+ success!
